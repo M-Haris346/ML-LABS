@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+scikit-image
+imbalanced-learn
+shap
+opencv-python-headless
+onnx
+onnxruntime
+sympy
+huggingface_hub
+requests
+jupyterlab
